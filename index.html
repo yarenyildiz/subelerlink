@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0">
+<title>Elma Market - Şube Seç</title>
+<style>
+  :root{
+    --red:#D6362C;
+    --red-dark:#B4261F;
+    --green:#2E8B3D;
+    --green-dark:#236B2F;
+    --bg:#F0F5F5;
+    --ink:#25302A;
+  }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+    min-height:100vh;
+    background:var(--bg);
+    font-family:'Segoe UI', system-ui, -apple-system, Arial, sans-serif;
+    color:var(--ink);
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:24px 16px;
+  }
+  .card{
+    width:100%;
+    max-width:420px;
+    text-align:center;
+  }
+  .logo-wrap{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    gap:10px;
+    margin-bottom:6px;
+  }
+  .logo-icon{
+    width:44px;
+    height:44px;
+    flex-shrink:0;
+  }
+  .logo-text{
+    font-size:30px;
+    font-weight:800;
+    color:var(--red);
+    letter-spacing:-0.5px;
+  }
+  .rule{
+    height:4px;
+    width:100%;
+    max-width:280px;
+    background:var(--red);
+    margin:8px auto 22px;
+    border-radius:2px;
+  }
+  .subtitle{
+    font-size:15px;
+    color:#4c5a52;
+    margin:0 0 28px;
+    line-height:1.5;
+  }
+  .subtitle strong{color:var(--ink);}
+  .branches{
+    display:flex;
+    flex-direction:column;
+    gap:14px;
+  }
+  .branch-btn{
+    display:flex;
+    align-items:center;
+    gap:14px;
+    width:100%;
+    padding:16px 18px;
+    background:#fff;
+    border:2px solid transparent;
+    border-radius:16px;
+    box-shadow:0 2px 10px rgba(37,48,42,0.08);
+    cursor:pointer;
+    text-align:left;
+    font-family:inherit;
+    transition:transform .12s ease, border-color .12s ease, box-shadow .12s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .branch-btn:active{
+    transform:scale(0.97);
+    border-color:var(--green);
+  }
+  .wa-icon{
+    width:40px;
+    height:40px;
+    flex-shrink:0;
+    background:var(--green);
+    border-radius:50%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+  }
+  .wa-icon svg{width:22px;height:22px;}
+  .branch-info{flex:1;}
+  .branch-name{
+    font-size:17px;
+    font-weight:700;
+    color:var(--ink);
+    display:block;
+  }
+  .branch-sub{
+    font-size:13px;
+    color:#7a8a80;
+    display:block;
+    margin-top:2px;
+  }
+  .arrow{
+    color:var(--green);
+    font-size:20px;
+    flex-shrink:0;
+  }
+  .footer-note{
+    margin-top:30px;
+    font-size:12px;
+    color:#8a9790;
+  }
+  .apple-mini{
+    display:flex;
+    justify-content:center;
+    margin-top:14px;
+    opacity:0.85;
+  }
+</style>
+</head>
+<body>
+  <div class="card">
+    <div class="logo-wrap">
+      <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 30c-2 -8 4 -14 12 -14 -2 8 -6 12 -12 14z" fill="#236B2F"/>
+        <path d="M50 30c14 -6 30 4 30 24 0 20 -16 34 -30 34s-30 -14 -30 -34c0 -18 14 -28 26 -25 1.5 0.4 2.8 0.7 4 1z" fill="#2E8B3D"/>
+        <ellipse cx="40" cy="45" rx="6" ry="9" fill="#ffffff" opacity="0.25"/>
+      </svg>
+      <span class="logo-text">elma market</span>
+    </div>
+    <div class="rule"></div>
+    <p class="subtitle">Bulunduğunuz <strong>şubeyi seçin</strong>,<br>WhatsApp üzerinden hemen yazışmaya başlayın.</p>
+
+    <div class="branches">
+      <button class="branch-btn" onclick="openWA('905302203949','Karaağaç')">
+        <span class="wa-icon">
+          <svg viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2m0 1.67c2.2 0 4.26.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.15 8.15 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23m-4.42 4.7c-.15 0-.4.06-.61.3-.21.24-.8.79-.8 1.92 0 1.13.82 2.22.93 2.37.12.16 1.6 2.55 3.95 3.48 1.95.77 2.35.62 2.77.58.42-.04 1.36-.55 1.55-1.09.19-.53.19-.99.13-1.09-.06-.09-.22-.15-.46-.27-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.93-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.93-1.19-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.31-.75-1.79-.2-.47-.4-.4-.54-.41z"/></svg>
+        </span>
+        <span class="branch-info">
+          <span class="branch-name">Karaağaç Şubesi</span>
+          <span class="branch-sub">WhatsApp'ta yazışmaya başla</span>
+        </span>
+        <span class="arrow">›</span>
+      </button>
+
+      <button class="branch-btn" onclick="openWA('905326913680','Arsuz')">
+        <span class="wa-icon">
+          <svg viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2m0 1.67c2.2 0 4.26.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.15 8.15 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23m-4.42 4.7c-.15 0-.4.06-.61.3-.21.24-.8.79-.8 1.92 0 1.13.82 2.22.93 2.37.12.16 1.6 2.55 3.95 3.48 1.95.77 2.35.62 2.77.58.42-.04 1.36-.55 1.55-1.09.19-.53.19-.99.13-1.09-.06-.09-.22-.15-.46-.27-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.93-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.93-1.19-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.31-.75-1.79-.2-.47-.4-.4-.54-.41z"/></svg>
+        </span>
+        <span class="branch-info">
+          <span class="branch-name">Arsuz Şubesi</span>
+          <span class="branch-sub">WhatsApp'ta yazışmaya başla</span>
+        </span>
+        <span class="arrow">›</span>
+      </button>
+
+      <button class="branch-btn" onclick="openWA('905015402531','Sarımazı')">
+        <span class="wa-icon">
+          <svg viewBox="0 0 24 24" fill="#fff"><path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38a9.9 9.9 0 0 0 4.74 1.21h.01c5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.87 9.87 0 0 0 12.04 2m0 1.67c2.2 0 4.26.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.7 8.23-8.24 8.23a8.2 8.2 0 0 1-4.19-1.15l-.3-.18-3.12.82.83-3.04-.2-.31a8.15 8.15 0 0 1-1.26-4.38c0-4.54 3.7-8.23 8.25-8.23m-4.42 4.7c-.15 0-.4.06-.61.3-.21.24-.8.79-.8 1.92 0 1.13.82 2.22.93 2.37.12.16 1.6 2.55 3.95 3.48 1.95.77 2.35.62 2.77.58.42-.04 1.36-.55 1.55-1.09.19-.53.19-.99.13-1.09-.06-.09-.22-.15-.46-.27-.24-.12-1.42-.7-1.64-.78-.22-.08-.38-.12-.54.12-.16.24-.62.78-.76.93-.14.16-.28.18-.52.06-.24-.12-1.01-.37-1.93-1.19-.71-.63-1.19-1.42-1.33-1.66-.14-.24-.01-.37.11-.49.11-.11.24-.28.36-.42.12-.14.16-.24.24-.4.08-.16.04-.3-.02-.42-.06-.12-.54-1.31-.75-1.79-.2-.47-.4-.4-.54-.41z"/></svg>
+        </span>
+        <span class="branch-info">
+          <span class="branch-name">Sarımazı Şubesi</span>
+          <span class="branch-sub">WhatsApp'ta yazışmaya başla</span>
+        </span>
+        <span class="arrow">›</span>
+      </button>
+    </div>
+
+    <div class="apple-mini">
+      <svg width="26" height="26" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+        <path d="M50 30c-2 -8 4 -14 12 -14 -2 8 -6 12 -12 14z" fill="#236B2F"/>
+        <path d="M50 30c14 -6 30 4 30 24 0 20 -16 34 -30 34s-30 -14 -30 -34c0 -18 14 -28 26 -25 1.5 0.4 2.8 0.7 4 1z" fill="#2E8B3D"/>
+      </svg>
+    </div>
+    <p class="footer-note">Elma Market · Şubenizi seçtiğinizde WhatsApp uygulaması açılacaktır.</p>
+  </div>
+
+<script>
+  function openWA(number, branchName){
+    const message = "Merhaba, Elma Market " + branchName + " şubesi ile iletişime geçtiniz. Size nasıl yardımcı olabiliriz?";
+    const url = "https://wa.me/" + number + "?text=" + encodeURIComponent(message);
+    window.open(url, "_blank");
+  }
+</script>
+</body>
+</html>
